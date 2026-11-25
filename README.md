@@ -32,7 +32,7 @@ The collection walks through the full life of a booking. The auth token and book
 |------|-------|
 | Sauce Demo flows: header, cart count, cart item, checkout total | `tests/saucedemo.spec.ts` |
 | Page Object Model: login, add to cart, cart check | `tests/improved/SauceDemoPOM.spec.ts`, `tests/Page/` |
-| Element handling: locators, checkbox, dropdown, iframe, JS alerts, multiple tabs, tables, screenshots, page title | other files in `tests/improved/` |
+| Element handling: locators, checkbox, dropdown, iframe, JS alerts, multiple tabs, tables, pagination, hooks, screenshots, page title | other files in `tests/improved/` |
 
 Everything under `tests/` runs, locally and in CI. `practice/original/` keeps the first versions of the practice tests for reference; Playwright does not run them. Screenshots are saved only for failed tests, and failed tests are retried twice in CI (no retries locally, so flaky tests show up).
 
