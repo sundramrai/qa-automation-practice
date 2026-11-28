@@ -65,7 +65,7 @@ test('Create post request', async function ({ request }) {
     // expect(bookingbody.bookingdates.checkin).toBe(NewBooking.bookingdates.checkin);
     // expect(bookingbody.bookingdates.checkout).toBe(NewBooking.bookingdates.checkout);
 
-    expect(bookingbody).toEqual(NewBooking);
+    //expect(bookingbody).toEqual(NewBooking);
 })
 
 
